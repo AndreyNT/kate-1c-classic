@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE language>
+<language name="1C BSL Classic" section="Sources" extensions="*.bsl;*.os" version="1" kateversion="5.79" casesensitive="0" priority="20" indenter="normal">
+  <highlighting>
+    <list name="keywords">
+      <item>Если</item>
+      <item>Тогда</item>
+      <item>ИначеЕсли</item>
+      <item>Иначе</item>
+      <item>КонецЕсли</item>
+      <item>Для</item>
+      <item>Каждого</item>
+      <item>Из</item>
+      <item>По</item>
+      <item>Пока</item>
+      <item>Цикл</item>
+      <item>КонецЦикла</item>
+      <item>Процедура</item>
+      <item>КонецПроцедуры</item>
+      <item>Функция</item>
+      <item>КонецФункции</item>
+      <item>Перем</item>
+      <item>Знач</item>
+      <item>Экспорт</item>
+      <item>Возврат</item>
+      <item>Продолжить</item>
+      <item>Прервать</item>
+      <item>Попытка</item>
+      <item>Исключение</item>
+      <item>КонецПопытки</item>
+      <item>ВызватьИсключение</item>
+      <item>Новый</item>
+      <item>Выполнить</item>
+      <item>Перейти</item>
+      <item>И</item>
+      <item>Или</item>
+      <item>Не</item>
+      <item>Асинх</item>
+      <item>Ждать</item>
+      <item>If</item>
+      <item>Then</item>
+      <item>ElsIf</item>
+      <item>Else</item>
+      <item>EndIf</item>
+      <item>For</item>
+      <item>Each</item>
+      <item>In</item>
+      <item>To</item>
+      <item>While</item>
+      <item>Do</item>
+      <item>EndDo</item>
+      <item>Procedure</item>
+      <item>EndProcedure</item>
+      <item>Function</item>
+      <item>EndFunction</item>
+      <item>Var</item>
+      <item>Val</item>
+      <item>Export</item>
+      <item>Return</item>
+      <item>Continue</item>
+      <item>Break</item>
+      <item>Try</item>
+      <item>Except</item>
+      <item>EndTry</item>
+      <item>Raise</item>
+      <item>New</item>
+      <item>Execute</item>
+      <item>Goto</item>
+      <item>And</item>
+      <item>Or</item>
+      <item>Not</item>
+      <item>Async</item>
+      <item>Await</item>
+    </list>
+    <list name="constants">
+      <item>Истина</item>
+      <item>Ложь</item>
+      <item>Неопределено</item>
+      <item>Null</item>
+      <item>True</item>
+      <item>False</item>
+      <item>Undefined</item>
+    </list>
+    <list name="query">
+      <item>ВЫБРАТЬ</item>
+      <item>РАЗРЕШЕННЫЕ</item>
+      <item>РАЗЛИЧНЫЕ</item>
+      <item>ПЕРВЫЕ</item>
+      <item>ИЗ</item>
+      <item>КАК</item>
+      <item>ГДЕ</item>
+      <item>СГРУППИРОВАТЬ</item>
+      <item>ПО</item>
+      <item>ИМЕЮЩИЕ</item>
+      <item>УПОРЯДОЧИТЬ</item>
+      <item>ВОЗР</item>
+      <item>УБЫВ</item>
+      <item>ИТОГИ</item>
+      <item>ОБЩИЕ</item>
+      <item>ИЕРАРХИЯ</item>
+      <item>ТОЛЬКО</item>
+      <item>ОБЪЕДИНИТЬ</item>
+      <item>ВСЕ</item>
+      <item>ЛЕВОЕ</item>
+      <item>ПРАВОЕ</item>
+      <item>ПОЛНОЕ</item>
+      <item>ВНУТРЕННЕЕ</item>
+      <item>ВНЕШНЕЕ</item>
+      <item>СОЕДИНЕНИЕ</item>
+      <item>ВЫБОР</item>
+      <item>КОГДА</item>
+      <item>ТОГДА</item>
+      <item>ИНАЧЕ</item>
+      <item>КОНЕЦ</item>
+      <item>В</item>
+      <item>МЕЖДУ</item>
+      <item>ПОДОБНО</item>
+      <item>СПЕЦСИМВОЛ</item>
+      <item>ЕСТЬ</item>
+      <item>NULL</item>
+      <item>НЕ</item>
+      <item>ИЛИ</item>
+      <item>И</item>
+      <item>ПОМЕСТИТЬ</item>
+      <item>УНИЧТОЖИТЬ</item>
+      <item>ИНДЕКСИРОВАТЬ</item>
+      <item>ДЛЯ</item>
+      <item>ИЗМЕНЕНИЯ</item>
+      <item>СУММА</item>
+      <item>КОЛИЧЕСТВО</item>
+      <item>МИНИМУМ</item>
+      <item>МАКСИМУМ</item>
+      <item>СРЕДНЕЕ</item>
+      <item>ЕСТЬNULL</item>
+      <item>ВЫРАЗИТЬ</item>
+      <item>ТИП</item>
+      <item>ТИПЗНАЧЕНИЯ</item>
+      <item>ЗНАЧЕНИЕ</item>
+      <item>ДАТАВРЕМЯ</item>
+      <item>НАЧАЛОПЕРИОДА</item>
+      <item>КОНЕЦПЕРИОДА</item>
+      <item>ДОБАВИТЬКДАТЕ</item>
+      <item>РАЗНОСТЬДАТ</item>
+      <item>ГОД</item>
+      <item>КВАРТАЛ</item>
+      <item>МЕСЯЦ</item>
+      <item>ДЕНЬ</item>
+      <item>НЕДЕЛЯ</item>
+      <item>ЧАС</item>
+      <item>МИНУТА</item>
+      <item>СЕКУНДА</item>
+      <item>ПРЕДСТАВЛЕНИЕ</item>
+      <item>ПРЕДСТАВЛЕНИЕССЫЛКИ</item>
+      <item>ПОДСТРОКА</item>
+      <item>ССЫЛКА</item>
+      <item>ВЫБОРКА</item>
+      <item>ДАТА</item>
+      <item>ЧИСЛО</item>
+      <item>СТРОКА</item>
+      <item>БУЛЕВО</item>
+      <item>SELECT</item>
+      <item>ALLOWED</item>
+      <item>DISTINCT</item>
+      <item>TOP</item>
+      <item>FROM</item>
+      <item>AS</item>
+      <item>WHERE</item>
+      <item>GROUP</item>
+      <item>BY</item>
+      <item>HAVING</item>
+      <item>ORDER</item>
+      <item>ASC</item>
+      <item>DESC</item>
+      <item>TOTALS</item>
+      <item>OVERALL</item>
+      <item>HIERARCHY</item>
+      <item>ONLY</item>
+      <item>UNION</item>
+      <item>ALL</item>
+      <item>LEFT</item>
+      <item>RIGHT</item>
+      <item>FULL</item>
+      <item>INNER</item>
+      <item>OUTER</item>
+      <item>JOIN</item>
+      <item>CASE</item>
+      <item>WHEN</item>
+      <item>THEN</item>
+      <item>ELSE</item>
+      <item>END</item>
+      <item>IN</item>
+      <item>BETWEEN</item>
+      <item>LIKE</item>
+      <item>ESCAPE</item>
+      <item>IS</item>
+      <item>NOT</item>
+      <item>OR</item>
+      <item>AND</item>
+      <item>INTO</item>
+      <item>DROP</item>
+      <item>INDEX</item>
+      <item>FOR</item>
+      <item>UPDATE</item>
+      <item>SUM</item>
+      <item>COUNT</item>
+      <item>MIN</item>
+      <item>MAX</item>
+      <item>AVG</item>
+      <item>ISNULL</item>
+      <item>CAST</item>
+      <item>TYPE</item>
+      <item>VALUETYPE</item>
+      <item>VALUE</item>
+      <item>DATETIME</item>
+      <item>BEGINOFPERIOD</item>
+      <item>ENDOFPERIOD</item>
+      <item>DATEADD</item>
+      <item>DATEDIFF</item>
+      <item>YEAR</item>
+      <item>QUARTER</item>
+      <item>MONTH</item>
+      <item>DAY</item>
+      <item>WEEK</item>
+      <item>HOUR</item>
+      <item>MINUTE</item>
+      <item>SECOND</item>
+      <item>PRESENTATION</item>
+      <item>SUBSTRING</item>
+      <item>REFS</item>
+      <item>NUMBER</item>
+      <item>STRING</item>
+      <item>BOOLEAN</item>
+    </list>
+    <contexts>
+      <context name="Normal" attribute="Code" lineEndContext="#stay">
+        <RegExpr attribute="Region" context="DirectiveLine" String="#(?:Область|Region)\b" insensitive="true" firstNonSpace="true" beginRegion="Region"/>
+        <RegExpr attribute="Region" context="DirectiveLine" String="#(?:КонецОбласти|EndRegion)\b" insensitive="true" firstNonSpace="true" endRegion="Region"/>
+        <RegExpr attribute="Directive" context="DirectiveLine" String="#(?:Если|If)\b" insensitive="true" firstNonSpace="true" beginRegion="PreprocIf"/>
+        <RegExpr attribute="Directive" context="DirectiveLine" String="#(?:КонецЕсли|EndIf)\b" insensitive="true" firstNonSpace="true" endRegion="PreprocIf"/>
+        <RegExpr attribute="Directive" context="DirectiveLine" String="#[\p{L}_][\p{L}\p{N}_]*" firstNonSpace="true"/>
+        <RegExpr attribute="Directive" context="#stay" String="&amp;[\p{L}_][\p{L}\p{N}_]*" firstNonSpace="true"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:Процедура|Procedure)(?![\p{L}\p{N}_])" insensitive="true" beginRegion="Procedure"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:КонецПроцедуры|EndProcedure)(?![\p{L}\p{N}_])" insensitive="true" endRegion="Procedure"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:Функция|Function)(?![\p{L}\p{N}_])" insensitive="true" beginRegion="Function"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:КонецФункции|EndFunction)(?![\p{L}\p{N}_])" insensitive="true" endRegion="Function"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:Если|If)(?![\p{L}\p{N}_])" insensitive="true" beginRegion="If"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:КонецЕсли|EndIf)(?![\p{L}\p{N}_])" insensitive="true" endRegion="If"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:Цикл|Do)(?![\p{L}\p{N}_])" insensitive="true" beginRegion="Loop"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:КонецЦикла|EndDo)(?![\p{L}\p{N}_])" insensitive="true" endRegion="Loop"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:Попытка|Try)(?![\p{L}\p{N}_])" insensitive="true" beginRegion="Try"/>
+        <RegExpr attribute="Keyword" context="#stay" String="(?:КонецПопытки|EndTry)(?![\p{L}\p{N}_])" insensitive="true" endRegion="Try"/>
+        <Detect2Chars attribute="Comment" context="Comment" char="/" char1="/"/>
+        <RegExpr attribute="Query text" context="EmbeddedQuery" String="&quot;(?=\s*(?:ВЫБРАТЬ|SELECT|УНИЧТОЖИТЬ|DROP)(?![\p{L}\p{N}_]))" insensitive="true"/>
+        <DetectChar attribute="String" context="String" char="&quot;"/>
+        <DetectChar attribute="Date" context="Date" char="'"/>
+        <keyword attribute="Keyword" context="#stay" String="keywords"/>
+        <keyword attribute="Constant" context="#stay" String="constants"/>
+        <RegExpr attribute="Number" context="#stay" String="[0-9]+(?:\.[0-9]+)?"/>
+        <RegExpr attribute="Code" context="#stay" String="[\p{L}_][\p{L}\p{N}_]*"/>
+        <AnyChar attribute="Operator" context="#stay" String="+-*/%=&lt;&gt;(),.;[]?:~"/>
+      </context>
+      <context name="DirectiveLine" attribute="Directive" lineEndContext="#pop"/>
+      <context name="Comment" attribute="Comment" lineEndContext="#pop"/>
+      <context name="String" attribute="String" lineEndContext="#stay">
+        <Detect2Chars attribute="String" context="#stay" char="&quot;" char1="&quot;"/>
+        <DetectChar attribute="String" context="#pop" char="&quot;"/>
+      </context>
+      <context name="Date" attribute="Date" lineEndContext="#pop">
+        <DetectChar attribute="Date" context="#pop" char="'"/>
+      </context>
+      <context name="EmbeddedQuery" attribute="Query text" lineEndContext="#stay">
+        <Detect2Chars attribute="Query text" context="#stay" char="&quot;" char1="&quot;"/>
+        <DetectChar attribute="Query text" context="#pop" char="&quot;"/>
+        <RegExpr attribute="Query comment" context="EmbeddedComment" String="//"/>
+        <RegExpr attribute="Query parameter" context="#stay" String="&amp;[\p{L}_][\p{L}\p{N}_]*"/>
+        <keyword attribute="Query keyword" context="#stay" String="query"/>
+        <keyword attribute="Constant" context="#stay" String="constants"/>
+        <RegExpr attribute="Number" context="#stay" String="[0-9]+(?:\.[0-9]+)?"/>
+        <RegExpr attribute="Query text" context="#stay" String="[\p{L}_][\p{L}\p{N}_]*"/>
+        <AnyChar attribute="Operator" context="#stay" String="+-*/%=&lt;&gt;(),.;[]"/>
+      </context>
+      <context name="EmbeddedComment" attribute="Query comment" lineEndContext="#pop">
+        <Detect2Chars attribute="Query comment" context="#stay" char="&quot;" char1="&quot;"/>
+        <DetectChar attribute="Query text" context="#pop#pop" char="&quot;"/>
+      </context>
+    </contexts>
+    <itemDatas>
+      <itemData name="Code" defStyleNum="dsNormal" spellChecking="false"/>
+      <itemData name="Keyword" defStyleNum="dsKeyword" spellChecking="false"/>
+      <itemData name="Constant" defStyleNum="dsConstant" spellChecking="false"/>
+      <itemData name="String" defStyleNum="dsString" spellChecking="false"/>
+      <itemData name="Date" defStyleNum="dsChar" spellChecking="false"/>
+      <itemData name="Number" defStyleNum="dsDecVal" spellChecking="false"/>
+      <itemData name="Operator" defStyleNum="dsOperator" spellChecking="false"/>
+      <itemData name="Comment" defStyleNum="dsComment" spellChecking="false"/>
+      <itemData name="Directive" defStyleNum="dsPreprocessor" spellChecking="false"/>
+      <itemData name="Region" defStyleNum="dsRegionMarker" spellChecking="false"/>
+      <itemData name="Query text" defStyleNum="dsString" spellChecking="false"/>
+      <itemData name="Query keyword" defStyleNum="dsKeyword" spellChecking="false"/>
+      <itemData name="Query parameter" defStyleNum="dsVariable" spellChecking="false"/>
+      <itemData name="Query comment" defStyleNum="dsComment" spellChecking="false"/>
+    </itemDatas>
+  </highlighting>
+  <general>
+    <comments>
+      <comment name="singleLine" start="//" position="afterwhitespace"/>
+    </comments>
+    <keywords casesensitive="0"/>
+    <folding indentationsensitive="0"/>
+  </general>
+</language>
