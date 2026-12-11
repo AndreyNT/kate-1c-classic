@@ -1,0 +1,516 @@
+{
+  "metadata": {
+    "name": "1C Classic Light",
+    "revision": 1
+  },
+  "editor-colors": {
+    "BackgroundColor": "#FFFFFF",
+    "TextSelection": "#316AC5",
+    "CurrentLine": "#F4F7FF",
+    "SearchHighlight": "#FFFF80",
+    "ReplaceHighlight": "#C7F5BB",
+    "IconBorder": "#F0F0F0",
+    "LineNumbers": "#808080",
+    "CurrentLineNumber": "#303030",
+    "Separator": "#D0D0D0",
+    "WordWrapMarker": "#D0D0D0",
+    "CodeFolding": "#BBD5F5",
+    "ModifiedLines": "#E8AA00",
+    "SavedLines": "#63A35C",
+    "SpellChecking": "#D00000",
+    "TabMarker": "#B8B8B8",
+    "IndentationLine": "#D8D8D8",
+    "BracketMatching": "#FFF0A0",
+    "MarkBookmark": "#366AC5",
+    "MarkBreakpointActive": "#D00000",
+    "MarkBreakpointReached": "#FF8800",
+    "MarkBreakpointDisabled": "#808080",
+    "MarkExecution": "#00A000",
+    "MarkWarning": "#E8AA00",
+    "MarkError": "#D00000",
+    "TemplateBackground": "#DCE7F5",
+    "TemplatePlaceholder": "#D4EBFF",
+    "TemplateFocusedPlaceholder": "#9DC7FF",
+    "TemplateReadOnlyPlaceholder": "#E0E0E0"
+  },
+  "text-styles": {
+    "Normal": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Keyword": {
+      "text-color": "#FF0000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Function": {
+      "text-color": "#0000FF",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Variable": {
+      "text-color": "#0000FF",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "ControlFlow": {
+      "text-color": "#FF0000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Operator": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "BuiltIn": {
+      "text-color": "#0000FF",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Extension": {
+      "text-color": "#0000FF",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Preprocessor": {
+      "text-color": "#993300",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Attribute": {
+      "text-color": "#993300",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "DataType": {
+      "text-color": "#0000FF",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "DecVal": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "BaseN": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Float": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Constant": {
+      "text-color": "#FF0000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Char": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "SpecialChar": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "String": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "VerbatimString": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "SpecialString": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Import": {
+      "text-color": "#0000FF",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Comment": {
+      "text-color": "#008000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Documentation": {
+      "text-color": "#008000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Annotation": {
+      "text-color": "#008000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "CommentVar": {
+      "text-color": "#008000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "RegionMarker": {
+      "text-color": "#993300",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Information": {
+      "text-color": "#005A8C",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Warning": {
+      "text-color": "#A06000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Alert": {
+      "text-color": "#C00000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Error": {
+      "text-color": "#C00000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    },
+    "Others": {
+      "text-color": "#000000",
+      "selected-text-color": "#FFFFFF",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike-through": false
+    }
+  },
+  "custom-styles": {
+    "1C BSL Classic": {
+      "Code": {
+        "text-color": "#0000FF",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Keyword": {
+        "text-color": "#FF0000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Constant": {
+        "text-color": "#FF0000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "String": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Date": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Number": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Operator": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Comment": {
+        "text-color": "#008000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Directive": {
+        "text-color": "#993300",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Region": {
+        "text-color": "#993300",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Query text": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Query keyword": {
+        "text-color": "#FF0000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Query parameter": {
+        "text-color": "#0000FF",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Query comment": {
+        "text-color": "#008000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      }
+    },
+    "1C Query Classic": {
+      "Code": {
+        "text-color": "#0000FF",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Keyword": {
+        "text-color": "#FF0000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Constant": {
+        "text-color": "#FF0000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "String": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Date": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Number": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Operator": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Comment": {
+        "text-color": "#008000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Directive": {
+        "text-color": "#993300",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Region": {
+        "text-color": "#993300",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Query text": {
+        "text-color": "#000000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Query keyword": {
+        "text-color": "#FF0000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Query parameter": {
+        "text-color": "#0000FF",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      },
+      "Query comment": {
+        "text-color": "#008000",
+        "selected-text-color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strike-through": false
+      }
+    }
+  }
+}
